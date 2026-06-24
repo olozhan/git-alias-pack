@@ -1,0 +1,7 @@
+[alias]
+    st = status -sb
+    co = checkout
+    br = branch --sort=-committerdate --format='%(refname:short) %(committerdate:relative)'
+    lg = log --oneline --graph --decorate --all
+    unstage = reset HEAD --
+    last = log -1 HEAD --stat

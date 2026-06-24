@@ -1,0 +1,6 @@
+[include]
+    path = git/aliases.gitconfig
+[core]
+    editor = vi
+[init]
+    defaultBranch = main

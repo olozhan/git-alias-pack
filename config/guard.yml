@@ -1,0 +1,7 @@
+# Settings read by bin/git-guard-push.sh.
+# Keep this file in the repository root when using the guard directly.
+protected_branches:
+  - main
+  - release
+force_push: deny
+require_clean: true
