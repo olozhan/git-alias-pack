@@ -4,3 +4,5 @@
     editor = vi
 [init]
     defaultBranch = main
+[alias]
+    push-safe = !"${GIT_ALIAS_HOME:-$HOME/.config/git-aliases}/bin/git-guard-push.sh"
